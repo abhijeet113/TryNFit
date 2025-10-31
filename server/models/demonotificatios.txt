@@ -1,0 +1,9 @@
+1. New Message Notification
+{
+    "type": "NEW_MESSAGE",
+    "from": "user456", // The user who sent the message
+    "to": "user123", // The user who received the message
+    "chatId": "chat789", // The chat conversation ID
+    "message": "Hey, are you available for a call tomorrow?",
+    "isRead": false
+  }
